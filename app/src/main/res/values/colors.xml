@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+        <color name="purple_primary">#6C3FC5</color>
+        <color name="purple_dark">#4A2790</color>
+        <color name="purple_light">#EDE7F9</color>
+        <color name="white">#FFFFFF</color>
+        <color name="status_aman">#2E7D32</color>
+        <color name="status_hampir">#F9A825</color>
+        <color name="status_kedaluwarsa">#C62828</color>
+</resources>
